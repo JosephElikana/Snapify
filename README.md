@@ -1,4 +1,4 @@
-Snapify + Gemini AI 🧠A professional Node.js application that generates screenshots of any website and uses Google's Gemini API to analyze the visual content.🚀 Getting StartedPrerequisitesNode.js (v14 or higher).Gemini API Key (Free from Google AI Studio).InstallationCreate a folder and save the files (server.js, index.html) there.Open terminal in that folder.Initialize and install dependencies:npm init -y
+A professional Node.js application that generates screenshots of any website and uses Google's Gemini API to analyze the visual content.🚀 Getting StartedPrerequisitesNode.js (v14 or higher).Gemini API Key (Free from Google AI Studio).InstallationCreate a folder and save the files (server.js, index.html) there.Open terminal in that folder.Initialize and install dependencies:npm init -y
 npm install express puppeteer puppeteer-extra puppeteer-extra-plugin-stealth @google/generative-ai dotenv
 🔑 Setup API KeyGet your API Key from aistudio.google.com.Create a file named .env in your project folder.Add this line to it:GEMINI_API_KEY=your_actual_api_key_here
 Running the AppStart the server:node server.js
